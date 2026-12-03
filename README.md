@@ -6,13 +6,13 @@ This is the homepage of the above-named module, which is offered to MSc and 4th-
 
 * Worksheets are available for [Dafny](dafny), [Isabelle](isabelle), and [SymbiYosys](yosys).
 
-* The module is assessed by a series of three practical tests in the last three Mondays of Autumn term 2026. These tests will be run on department computers, and taken individually.
+* The module is assessed by a series of three practical tests in the last three weeks of Autumn term 2026. These tests will be run on department computers, and taken individually.
 
 * In previous years, the module was assessed by take-home coursework. All of those coursework exercises are available below, with full solutions.
 
-## Summary of past coursework questions
+## Summary of past questions
 
-Click on the links below to access the coursework questions (with model answers) from previous years.
+Click on the links below to access the questions (with model answers) from previous years.
 
 - [Dafny 2019](dafny/2019): bubble sort; selection sort; insertion sort; shellsort; Johnsort.
 
@@ -47,3 +47,5 @@ Click on the links below to access the coursework questions (with model answers)
 - [Dafny 2025](dafny/2025): doublesort.
 
 - [SymbiYosys 2025](yosys/2025): verifying a divider.
+
+- [Isabelle 2026](isabelle/2026): introducing and optimising MAJ gates.

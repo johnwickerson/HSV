@@ -69,9 +69,7 @@ module divider (          // 5-bit unsigned integer divider
   end
 
 `ifdef FORMAL
-`ifdef VERIFIC
- // Verification goes here.
-`endif
+
 `endif
        
 endmodule
